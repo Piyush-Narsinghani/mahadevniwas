@@ -11,9 +11,9 @@ so the site stays true until the next update.
 import glob, re
 
 GOOGLE_RATING = "4.9"    # Google Maps rating
-GOOGLE_COUNT  = 151      # Google Maps review count
-AIRBNB_RATING = "4.93"   # Airbnb overall host rating (Hosting > Insights > Reviews)
-AIRBNB_COUNT  = 187      # Airbnb total reviews
+GOOGLE_COUNT  = 152      # Google Maps review count
+AIRBNB_RATING = "4.87"   # Airbnb overall host rating (Hosting > Insights > Reviews)
+AIRBNB_COUNT  = 194      # Airbnb total reviews
 
 def plus(n): return f"{(n // 10) * 10}+"
 g, gc, a, ac = GOOGLE_RATING, plus(GOOGLE_COUNT), AIRBNB_RATING, plus(AIRBNB_COUNT)
